@@ -653,7 +653,6 @@ href="file:///C:/Users/Sanches/AppData/Local/Packages/oice_16_974fa576_32c1d314_
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -717,7 +716,6 @@ div.WordSection1
 	font-size:10.0pt;
 	font-family:"Times New Roman",serif;
 	mso-bidi-font-family:"DejaVu Sans";}
-</style>
 <![endif]-->
 </head>
 
